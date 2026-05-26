@@ -1,0 +1,8 @@
+torch
+torchaudio
+torchcodec
+pydub
+pandas
+inaSpeechSegmenter
+silero-vad
+tf-keras<2.20
