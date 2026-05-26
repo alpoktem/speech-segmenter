@@ -3,3 +3,5 @@ output/
 __pycache__/
 *.pyc
 .DS_Store
+Radio_Speech_Segmentation_Pipeline(1).ipynb
+run_all.sh
